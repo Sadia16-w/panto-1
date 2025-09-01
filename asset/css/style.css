@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root {
+  --font-family: "Gilroy-Medium", sans-serif;
+  --second-family: "Gilroy-Regular", sans-serif;
+  --third-family: "Inter", sans-serif;
+  --font3: "Gilroy-Bold", sans-serif;
+  --font4: "DM Sans", sans-serif;
+  --font5: "Gilroy-SemiBold", sans-serif;
+}
+
+*{
+ padding: 0;
+ margin: 0;
+  box-sizing: border-box;
+
+}
+
+header {
+
+background-color: green;
+padding: 30px 0;
+
+
+
+}
+
+body{
+
+
+   font-family: var(--font3);
+}
+
+.container{
+
+max-width: 1296px;
+margin: auto;
+
+ 
+}
+
+.row{
+display: flex;
+flex-wrap: wrap;
+
+}
+
+a{
+
+  text-decoration: none;
+  color: beige;
+
+}
+
+
+ul  li {
+
+  list-style: none;
+  display: inline-block;
+  
+  margin: 0 25px;
+}
+
+header .logo{
+
+  width: 20%;
+
+}
+
+header .menu  {
+
+  width: 60%;
+
+ text-align: center;
+ font-weight: 400;
+  font-size: 18px;
+
+  
+}
+
+header .cartitem{
+
+  width: 20%;
+   margin-right: -30px;
+
+}
+
+header .cartcount{
+
+  position: absolute;
+  border-radius: 50%;
+   background-color: #e58411;
+   width: 20px;
+  height: 20px;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 20px;
+  left: 20px;
+
+}
+
+header .cartitem{
+
+  font-size: 30px;
+  position: relative;
+}
+ header .menu span a {
+
+   margin-left: 8 px;
+ }
+
+ header .submenu{
+  margin-top: 80px;
+  opacity: 0;
+  visibility: hidden;
+  position: absolute;
+  background-color: beige;
+  width: 250px;
+  transition: 0.3s;
+  border: 1px solid #ccc;
+  
+ }
+header .submenu li {
+  display: block;
+  padding: 0;
+  
+  }
+
+header .submenu a {
+
+  color: black;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 8px 16px;
+  display: block;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+header .menu li:hover .submenu{
+  margin-top: 0 ;
+ opacity: 1;
+ visibility: visible;
+
+}
